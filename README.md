@@ -1,6 +1,6 @@
 <div align="center">
 
-# GraphBit - High Performance Agentic Framework
+# GraphBit - High Performance Agentic Framework afgadg
 
 <p align="center">
     <img src="assets/logo(circle).png" width="160px" alt="Logo" />
